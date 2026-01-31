@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Consulting Services</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      color: #222;
+    }
+
+    header {
+      background: linear-gradient(to right, #0f172a, #2563eb);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      max-width: 600px;
+      margin: auto;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 25px;
+      background: white;
+      color: #2563eb;
+      font-weight: bold;
+      border-radius: 6px;
+      text-decoration: none;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .card {
+      padding: 20px;
+      border-radius: 12px;
+      background: #f9fafb;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+      text-align: center;
+    }
+
+    .card h3 {
+      margin-top: 0;
+      color: #2563eb;
+    }
+
+    form {
+      display: grid;
+      gap: 15px;
+      max-width: 500px;
+      margin: auto;
+      margin-top: 30px;
+    }
+
+    input, textarea {
+      padding: 12px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      width: 100%;
+      font-size: 1rem;
+    }
+
+    button {
+      padding: 12px;
+      background: #2563eb;
+      border: none;
+      color: white;
+      font-size: 1rem;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #1e40af;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #0f172a;
+      color: white;
+      margin-top: 50px;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HERO SECTION -->
+  <header>
+    <h1>AI Consulting for Modern Businesses</h1>
+    <p>
+      We help startups and enterprises automate workflows, build AI solutions,
+      and scale smarter with artificial intelligence.
+    </p>
+    <a href="#contact" class="btn">Book a Free Consultation</a>
+  </header>
+
+  <!-- SERVICES -->
+  <section>
+    <h2 style="text-align:center;">Our AI Services</h2>
+
+    <div class="services">
+      <div class="card">
+        <h3>AI Automation</h3>
+        <p>Streamline business operations with AI-driven automation tools.</p>
+      </div>
+
+      <div class="card">
+        <h3>Chatbot Development</h3>
+        <p>Build smart customer support bots using GPT & NLP technologies.</p>
+      </div>
+
+      <div class="card">
+        <h3>AI Strategy Consulting</h3>
+        <p>We guide your company in adopting AI in the most impactful way.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section>
+    <h2 style="text-align:center;">Why Choose Us?</h2>
+    <p style="max-width:800px; margin:auto; text-align:center;">
+      Our experts combine AI research, engineering, and business strategy to deliver real results.
+      We focus on building scalable AI solutions that save time, reduce costs, and boost growth.
+    </p>
+  </section>
+
+  <!-- CONTACT FORM -->
+  <section id="contact">
+    <h2 style="text-align:center;">Contact Us</h2>
+
+    <!-- Netlify Perfect Working Form -->
+    <form name="contact"
+          method="POST"
+          data-netlify="true"
+          action="/thank-you.html">
+
+      <!-- Required Hidden Field -->
+      <input type="hidden" name="form-name" value="contact" />
+
+      <!-- Spam Protection (Netlify Detects Form Properly) -->
+      <p style="display:none;">
+        <label>Don’t fill this out: <input name="bot-field" /></label>
+      </p>
+
+      <input type="text" name="name" placeholder="Your Name" required />
+
+      <input type="email" name="email" placeholder="Your Email" required />
+
+      <textarea name="message" rows="5"
+        placeholder="How can we help?" required></textarea>
+
+      <button type="submit">Send Message</button>
+
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Matrix AI Consulting. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
